@@ -1,6 +1,6 @@
 ---
-title: Manual de usuario — instalar Antigravity CLI paso a paso
-description: Guía sencilla y sin tecnicismos para instalar Antigravity CLI (agy) en tu computadora, paso a paso, en Linux, macOS o Windows.
+title: "Manual de usuario — instalar Antigravity CLI paso a paso"
+description: "Guía sencilla y sin tecnicismos para instalar Antigravity CLI (agy) en tu computadora, paso a paso, en Linux, macOS o Windows."
 ---
 
 # Manual de usuario (paso a paso)

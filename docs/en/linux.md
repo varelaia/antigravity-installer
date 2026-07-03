@@ -1,6 +1,6 @@
 ---
-title: Install Antigravity CLI (agy) on Linux
-description: How to install Google Antigravity's agy command on Linux (Ubuntu, Debian, Fedora, Arch, WSL), configure the PATH and verify the installation.
+title: "Install Antigravity CLI (agy) on Linux"
+description: "How to install Google Antigravity's agy command on Linux (Ubuntu, Debian, Fedora, Arch, WSL), configure the PATH and verify the installation."
 ---
 
 # Install Antigravity CLI on Linux

@@ -1,6 +1,6 @@
 ---
-title: Install Antigravity CLI (agy) on macOS
-description: How to install Google Antigravity's agy command on macOS (Intel and Apple Silicon), resolve Gatekeeper quarantine, configure zsh and the Keychain.
+title: "Install Antigravity CLI (agy) on macOS"
+description: "How to install Google Antigravity's agy command on macOS (Intel and Apple Silicon), resolve Gatekeeper quarantine, configure zsh and the Keychain."
 ---
 
 # Install Antigravity CLI on macOS

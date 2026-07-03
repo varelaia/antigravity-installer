@@ -1,6 +1,6 @@
 ---
-title: Install skills in Antigravity CLI (optional catalog)
-description: How to add skills to the Antigravity CLI agent with the community Antigravity Awesome Skills catalog via npx. Requires Node.js (optional).
+title: "Install skills in Antigravity CLI (optional catalog)"
+description: "How to add skills to the Antigravity CLI agent with the community Antigravity Awesome Skills catalog via npx. Requires Node.js (optional)."
 ---
 
 # Skills for Antigravity CLI (optional)

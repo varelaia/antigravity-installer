@@ -1,6 +1,6 @@
 ---
-title: User manual — install Antigravity CLI step by step
-description: Simple, non-technical guide to install Antigravity CLI (agy) on your computer, step by step, on Linux, macOS or Windows.
+title: "User manual — install Antigravity CLI step by step"
+description: "Simple, non-technical guide to install Antigravity CLI (agy) on your computer, step by step, on Linux, macOS or Windows."
 ---
 
 # User manual (step by step)

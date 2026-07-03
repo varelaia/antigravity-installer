@@ -1,6 +1,6 @@
 ---
-title: How to install Antigravity CLI (agy) on Linux, macOS and Windows
-description: Complete guide to install Antigravity CLI, Google's agy command, on Linux, macOS and Windows. Scripts, manuals and troubleshooting.
+title: "How to install Antigravity CLI (agy) on Linux, macOS and Windows"
+description: "Complete guide to install Antigravity CLI, Google's agy command, on Linux, macOS and Windows. Scripts, manuals and troubleshooting."
 ---
 
 # How to install Antigravity CLI (`agy`)

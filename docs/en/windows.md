@@ -1,6 +1,6 @@
 ---
-title: Install Antigravity CLI (agy) on Windows
-description: How to install Google Antigravity's agy command on Windows 10/11 with PowerShell or CMD, without administrator privileges, and configure the user PATH.
+title: "Install Antigravity CLI (agy) on Windows"
+description: "How to install Google Antigravity's agy command on Windows 10/11 with PowerShell or CMD, without administrator privileges, and configure the user PATH."
 ---
 
 # Install Antigravity CLI on Windows

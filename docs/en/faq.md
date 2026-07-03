@@ -1,6 +1,6 @@
 ---
-title: Frequently asked questions about Antigravity CLI (agy)
-description: Why doesn't Antigravity CLI install with npm? Where does the agy binary live? How is it updated? Answers to common installation questions.
+title: "Frequently asked questions about Antigravity CLI (agy)"
+description: "Why doesn't Antigravity CLI install with npm? Where does the agy binary live? How is it updated? Answers to common installation questions."
 ---
 
 # Frequently asked questions

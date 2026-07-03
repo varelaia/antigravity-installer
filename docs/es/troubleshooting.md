@@ -1,13 +1,15 @@
 ---
-title: Solución de problemas de Antigravity CLI (agy)
-description: Errores comunes al instalar Antigravity CLI y cómo resolverlos: agy command not found, PATH, permisos, checksum, cuarentena de macOS, musl.
+title: "Solución de problemas de Antigravity CLI (agy)"
+description: "Errores comunes al instalar Antigravity CLI y cómo resolverlos: agy command not found, PATH, permisos, checksum, cuarentena de macOS, musl."
 ---
 
 # Solución de problemas
 
 ## `agy: command not found` / `agy no se reconoce`
 
-El binario se instaló pero no está en tu `PATH`, o la terminal aún no recargó el perfil.
+El binario **sí se instaló**; lo que falla es el `PATH` (la terminal aún no lo encuentra).
+**No reinstales** — es un problema de ruta, no de instalación. El binario queda en
+**`~/.local/bin/agy`** (en Windows: `%LOCALAPPDATA%\agy\bin\agy.exe`).
 
 === "Linux / macOS"
 
@@ -28,6 +30,13 @@ El binario se instaló pero no está en tu `PATH`, o la terminal aún no recarg�
 !!! info "Por qué pasa"
     Un script no puede cambiar el `PATH` de la terminal que lo invocó. Siempre necesitas
     una **terminal nueva** o `source` tras instalar.
+
+!!! danger "NO concluyas 'no se instaló' si `which agy` no devuelve nada"
+    Un `which agy` vacío, o un `find` que no encuentra nada, **NO** significa que la
+    instalación falló — casi siempre significa que **buscaste en el lugar equivocado**. El
+    binario está en **`~/.local/bin/agy`**, no en `~/.antigravity/` ni en `/usr/local/bin`.
+    Comprueba SIEMPRE con `ls -l ~/.local/bin/agy` (o corre `~/.local/bin/agy --version`);
+    **nunca** deduzcas "no instalado" desde un `which`/`find` en otras rutas.
 
 !!! warning "macOS: el instalador oficial dice `~/.bashrc`, pero macOS usa `zsh`"
     El instalador oficial de Google (`curl … | bash`) corre bajo `bash` y sugiere añadir el

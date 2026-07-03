@@ -1,6 +1,6 @@
 ---
-title: Operational manual — Antigravity CLI (agy)
-description: Operating Antigravity CLI: update, reinstall, uninstall, fleet/CI install, Docker containers and custom directory.
+title: "Operational manual — Antigravity CLI (agy)"
+description: "Operating Antigravity CLI: update, reinstall, uninstall, fleet/CI install, Docker containers and custom directory."
 ---
 
 # Operational manual

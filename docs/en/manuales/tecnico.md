@@ -1,6 +1,6 @@
 ---
-title: Technical manual — Antigravity CLI (agy)
-description: How the Antigravity CLI installer works internally: Go binary architecture, manifest, SHA512 verification, platform detection and PATH.
+title: "Technical manual — Antigravity CLI (agy)"
+description: "How the Antigravity CLI installer works internally: Go binary architecture, manifest, SHA512 verification, platform detection and PATH."
 ---
 
 # Technical manual

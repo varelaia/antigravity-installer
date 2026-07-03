@@ -1,6 +1,6 @@
 ---
-title: Manual operativo — Antigravity CLI (agy)
-description: Operar Antigravity CLI: actualizar, reinstalar, desinstalar, instalar en flota/CI, contenedores Docker y directorio personalizado.
+title: "Manual operativo — Antigravity CLI (agy)"
+description: "Operar Antigravity CLI: actualizar, reinstalar, desinstalar, instalar en flota/CI, contenedores Docker y directorio personalizado."
 ---
 
 # Manual operativo
