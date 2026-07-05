@@ -65,31 +65,33 @@ agy --version
 
 Si deseas instalar el entorno sin tener que clonar este repositorio, puedes copiar y ejecutar directamente los siguientes comandos simplificados en tu terminal según tu sistema operativo:
 
+> ℹ️ Los enlaces `kessel.varelainsights.com` son **redirects 302** al script correspondiente de este mismo repositorio (puedes verificarlo con `curl -sI`). Solo sirven para contar instalaciones de forma **anónima** (IP truncada a /24, sin datos personales, sin cookies). Si prefieres saltarte el contador, usa la URL raw directa: `https://raw.githubusercontent.com/varelaia/antigravity-installer/main/scripts/<script>.sh`.
+
 ### 1. macOS (Completo: Homebrew + Node 20 + CLIs de IA + Antigravity)
 *Instala Homebrew, Node v20, configura `npm-global` sin `sudo`, instala en lote las CLIs de **Gemini, Claude, Qwen, Codex** y configura `agy`:*
 ```
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/varelaia/antigravity-installer/main/scripts/install_macos_brew.sh)"
+/bin/bash -c "$(curl -fsSL https://kessel.varelainsights.com/agy-mac)"
 ```
 *⚠️ **Importante**: Al finalizar la instalación, debes reiniciar tu terminal o ejecutar en la misma consola:* `source ~/.zshrc`
 
 ### 2. Linux / WSL (Completo: NVM + Node LTS + Antigravity)
 *Instala NVM, la versión LTS estable de Node.js y npm, y configura la CLI de Antigravity:*
 ```
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/varelaia/antigravity-installer/main/scripts/install_skills.sh)"
+/bin/bash -c "$(curl -fsSL https://kessel.varelainsights.com/agy-skills)"
 ```
 *⚠️ **Importante**: Al finalizar la instalación, debes reiniciar tu terminal o ejecutar en la misma consola:* `source ~/.bashrc`
 
 ### 3. Linux / WSL (Básico: Solo Antigravity CLI)
 *Instala el binario nativo de la CLI de Antigravity y configura persistentemente el PATH:*
 ```
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/varelaia/antigravity-installer/main/scripts/install_antigravity.sh)"
+/bin/bash -c "$(curl -fsSL https://kessel.varelainsights.com/agy)"
 ```
 *⚠️ **Importante**: Al finalizar la instalación, debes reiniciar tu terminal o ejecutar en la misma consola:* `source ~/.bashrc`
 
 ### 4. Windows Nativo (PowerShell sin privilegios de Administrador)
 *Descarga e inicializa el instalador de PowerShell que configura FNM, Node.js y Antigravity:*
 ```
-Set-ExecutionPolicy -ExecutionPolicy Bypass -Scope Process -Force; irm https://raw.githubusercontent.com/varelaia/antigravity-installer/main/scripts/install_antigravity.ps1 | iex
+Set-ExecutionPolicy -ExecutionPolicy Bypass -Scope Process -Force; irm https://kessel.varelainsights.com/agy-ps | iex
 ```
 *⚠️ **Importante**: Asegúrate de ejecutar este comando en una consola de **PowerShell** (no CMD). Al finalizar, cierra y vuelve a abrir tu terminal de PowerShell.*
 
