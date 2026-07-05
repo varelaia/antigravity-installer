@@ -85,3 +85,33 @@ or explain what happened. Here you'll find:
 - Answers to the real questions: *where does the binary live? how do I update it? how do I uninstall it?*
 
 > Community project by [Varela Insights](https://www.varelainsights.com). Not affiliated with Google.
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "antigravity-installer",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Linux, macOS, Windows",
+  "description": "Sudo-free installer for Google's Antigravity CLI (agy) plus AI coding CLIs (Gemini, Claude Code, Qwen, Codex) on Linux/WSL, macOS and Windows.",
+  "inLanguage": "en",
+  "url": "https://varelaia.github.io/antigravity-installer/",
+  "sameAs": "https://github.com/varelaia/antigravity-installer",
+  "license": "https://opensource.org/licenses/MIT",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "Varela Insights",
+    "url": "https://www.varelainsights.com/",
+    "founder": {
+      "@type": "Person",
+      "name": "Irving Varela"
+    }
+  }
+}
+</script>

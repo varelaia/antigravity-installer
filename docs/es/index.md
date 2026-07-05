@@ -85,3 +85,33 @@ ni explicarte qué pasó. Aquí encontrarás:
 - Respuestas a las dudas reales: *¿dónde queda el binario? ¿cómo lo actualizo? ¿cómo lo desinstalo?*
 
 > Proyecto comunitario de [Varela Insights](https://www.varelainsights.com). No afiliado a Google.
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "antigravity-installer",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Linux, macOS, Windows",
+  "description": "Instalador sin sudo de Google Antigravity CLI (agy) + CLIs de IA (Gemini, Claude Code, Qwen, Codex) para Linux/WSL, macOS y Windows. One-liners, catálogo de skills y manuales ES/EN.",
+  "inLanguage": "es",
+  "url": "https://varelaia.github.io/antigravity-installer/",
+  "sameAs": "https://github.com/varelaia/antigravity-installer",
+  "license": "https://opensource.org/licenses/MIT",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "Varela Insights",
+    "url": "https://www.varelainsights.com/",
+    "founder": {
+      "@type": "Person",
+      "name": "Irving Varela"
+    }
+  }
+}
+</script>

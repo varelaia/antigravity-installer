@@ -1,0 +1,28 @@
+# Antigravity CLI — Guía de Instalación (antigravity-installer)
+
+> Instalador sin sudo de Google Antigravity CLI (agy) + CLIs de IA (Gemini, Claude Code, Qwen, Codex) para Linux/WSL, macOS y Windows. One-liners, catálogo de skills y manuales ES/EN.
+
+## Páginas (ES)
+- https://varelaia.github.io/antigravity-installer/faq/
+- https://varelaia.github.io/antigravity-installer/
+- https://varelaia.github.io/antigravity-installer/linux/
+- https://varelaia.github.io/antigravity-installer/macos/
+- https://varelaia.github.io/antigravity-installer/skills/
+- https://varelaia.github.io/antigravity-installer/troubleshooting/
+- https://varelaia.github.io/antigravity-installer/windows/
+
+## Pages (EN)
+- https://varelaia.github.io/antigravity-installer/en/faq/
+- https://varelaia.github.io/antigravity-installer/en/
+- https://varelaia.github.io/antigravity-installer/en/linux/
+- https://varelaia.github.io/antigravity-installer/en/macos/
+- https://varelaia.github.io/antigravity-installer/en/skills/
+- https://varelaia.github.io/antigravity-installer/en/troubleshooting/
+- https://varelaia.github.io/antigravity-installer/en/windows/
+
+## Código / Source
+- https://github.com/varelaia/antigravity-installer
+
+## Autor / Author
+- Varela Insights (Irving Varela) — https://www.varelainsights.com/
+- Licencia MIT / MIT license
