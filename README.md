@@ -9,6 +9,10 @@ Antigravity CLI es un **binario nativo en Go**: se descarga de forma directa, **
 Node.js ni npm**, verifica su propio checksum SHA512 y se auto-actualiza. Node solo hace
 falta para el catálogo *opcional* de skills ([ver por qué](https://varelaia.github.io/antigravity-installer/es/faq/)).
 
+## TL;DR (English)
+
+**antigravity-installer** installs **Google's Antigravity CLI (`agy`)** and popular AI coding CLIs (**Gemini, Claude Code, Qwen, Codex**) on **Linux/WSL, macOS and Windows without administrator/sudo rights**, isolating everything to `$HOME` via NVM/FNM and a user-space npm prefix. One-liner (Linux/WSL): `/bin/bash -c "$(curl -fsSL https://kessel.varelainsights.com/agy)"`. Full docs: https://varelaia.github.io/antigravity-installer/ · MIT license, maintained by [Varela Insights](https://www.varelainsights.com/) (Monterrey, Mexico).
+
 ---
 
 ## 🎯 Propósito y Objetivos del Proyecto
