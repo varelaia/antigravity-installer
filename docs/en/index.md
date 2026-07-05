@@ -3,6 +3,14 @@ title: "How to install Antigravity CLI (agy) on Linux, macOS and Windows"
 description: "Complete guide to install Antigravity CLI, Google's agy command, on Linux, macOS and Windows. Scripts, manuals and troubleshooting."
 ---
 
+<div class="vi-hero">
+  <p class="vi-kicker">Varela Insights</p>
+  <h2>Install <strong>Antigravity CLI</strong> without sudo</h2>
+  <p class="vi-sub">Linux · macOS · Windows — verifiable one-liners, skills catalog, EN/ES manuals</p>
+  <p><a class="vi-btn" href="#quick-install">Install now</a><a class="vi-btn vi-btn--ghost" href="https://github.com/varelaia/antigravity-installer">GitHub</a></p>
+</div>
+
+
 # How to install Antigravity CLI (`agy`)
 
 **Antigravity CLI** is the terminal interface for Google's AI agent
