@@ -5,6 +5,24 @@ description: "Errores comunes al instalar Antigravity CLI y cómo resolverlos: a
 
 # Solución de problemas
 
+## `antigravity: command not found` (probaste el nombre equivocado)
+
+Corriste el instalador oficial, terminó sin errores (checksum verificado, PATH
+añadido a `~/.bashrc`/`~/.profile`) — y aun así `antigravity --version` dice
+`command not found`. **No falló nada**: el comando no se llama `antigravity`,
+se llama **`agy`**.
+
+```bash
+agy --version
+```
+
+!!! info "Por qué confunde"
+    El producto, el dominio (`antigravity.google`) y el propio instalador se
+    llaman "Antigravity" — pero el binario que queda en `~/.local/bin/` es
+    `agy`. Es la primera duda de casi todo el que instala por primera vez, y
+    puede hacerte creer que la instalación falló cuando en realidad terminó
+    bien.
+
 ## `agy: command not found` / `agy no se reconoce`
 
 El binario **sí se instaló**; lo que falla es el `PATH` (la terminal aún no lo encuentra).
