@@ -130,10 +130,29 @@ La CLI de Antigravity intenta abrir un navegador gráfico local para iniciar ses
     *Copia la URL de verificación mostrada, ábrela en el navegador de tu computadora local y pega de vuelta el código de confirmación en la consola.*
 
 ### La sesión me vuelve a pedir Login cada vez que abro otra terminal
-En servidores headless de Linux, no hay un llavero de seguridad activo (`keyring` / `dbus`) en sesiones SSH SSH-non-interactive.
-*   **Solución**: Utiliza una API Key de Google Gemini agregándola al final de tu archivo de configuración de shell (`~/.bashrc`):
+En servidores headless de Linux, no hay un llavero de seguridad activo (`keyring` / `dbus`) en sesiones SSH non-interactive.
+
+> **⚠ Nota importante sobre `ANTIGRAVITY_API_KEY`**: Esta variable de entorno **se documentó
+> anteriormente** como solución para sesiones headless, pero en la práctica **no funciona con
+> el binario `agy` actual**. El CLI de Antigravity usa autenticación **OAuth de Google**
+> (vía `daily-cloudcode-pa.googleapis.com`) y almacena el token en el keyring del sistema
+> — no lee `ANTIGRAVITY_API_KEY` ni `GEMINI_API_KEY` para autenticarse. Si ves el error
+> `Error: authentication required`, necesitas completar el flujo OAuth (interactivo o headless).
+
+*   **Solución real (headless / SSH)**: Completa el flujo OAuth en modo headless:
     ```bash
-    export ANTIGRAVITY_API_KEY="tu_api_key_de_gemini"
+    unset DISPLAY && agy
+    ```
+    `agy` imprimirá una URL de OAuth. Ábrela en el navegador de tu máquina local, autoriza,
+    y pega el código de regreso en la consola. El token se guardará localmente.
+
+*   **Solución real (persistencia de sesión)**: Si el token OAuth caduca entre sesiones,
+    asegúrate de tener un keyring funcional en tu servidor:
+    ```bash
+    # Instala dbus + gnome-keyring en servidores headless (Debian/Ubuntu):
+    sudo apt install dbus gnome-keyring
+    # Inicia el keyring en tu sesión:
+    eval $(dbus-launch --sh-syntax) && gnome-keyring-daemon --start
     ```
 
 ---
