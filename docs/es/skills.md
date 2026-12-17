@@ -53,3 +53,7 @@ El instalador es **interactivo**: te preguntará a qué agente integrar las skil
 | `.agents/skills/` y `.agents/AGENTS.md` | Reglas y skills por proyecto (workspace) |
 
 Antigravity detecta estas ubicaciones automáticamente al arrancar.
+
+## Varela Insights
+
+El [catálogo público de Varela](https://github.com/varelaia/claude-skills-public) incluye 17 metodologías en español. Clona el repositorio y ejecuta `./install.sh` con tu usuario. Este catálogo utiliza Python 3.

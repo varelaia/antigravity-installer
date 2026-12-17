@@ -53,3 +53,7 @@ The installer is **interactive**: it will ask which agent to integrate the skill
 | `.agents/skills/` and `.agents/AGENTS.md` | Per-project (workspace) rules and skills |
 
 Antigravity detects these locations automatically at startup.
+
+## Varela Insights
+
+The [Varela public catalog](https://github.com/varelaia/claude-skills-public) includes 17 Spanish-language methodologies. Clone the repository and run `./install.sh` as your user. This catalog uses Python 3.

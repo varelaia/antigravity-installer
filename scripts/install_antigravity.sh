@@ -72,15 +72,15 @@ fi
 
 # 4) Cargar en la sesión actual (solo este subshell) y verificar.
 export PATH="$BIN_DIR:$PATH"
-if command -v agy >/dev/null 2>&1; then
+if version=$(agy --version) && [[ -n $version ]]; then
     say ""
     say "=== ✅ Antigravity CLI lista ==="
     say "Ruta:    $(command -v agy)"
-    say "Versión: $(agy --version 2>/dev/null || echo '(ejecuta: agy --version)')"
+    say "Versión: $version"
     say ""
     say "⚠ Abre una terminal NUEVA o ejecuta:  source $PROFILE"
     say "   (el PATH exportado aquí no se propaga al shell que lanzó este script)."
 else
-    say "✗ 'agy' no quedó en el PATH. Ejecuta:  source $PROFILE" >&2
+    say "✗ No se pudo ejecutar agy --version. Revisa la instalación y el PATH." >&2
     exit 1
 fi

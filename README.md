@@ -20,7 +20,7 @@ falta para el catálogo *opcional* de skills ([ver por qué](https://varelaia.gi
 
 ## TL;DR (English)
 
-**antigravity-installer** installs **Google's Antigravity CLI (`agy`)** and popular AI coding CLIs (**Gemini, Claude Code, Qwen, Codex**) on **Linux/WSL, macOS and Windows without administrator/sudo rights**, isolating everything to `$HOME` via NVM/FNM and a user-space npm prefix. One-liner (Linux/WSL): `/bin/bash -c "$(curl -fsSL https://kessel.varelainsights.com/agy)"`. Full docs: https://varelaia.github.io/antigravity-installer/ · MIT license, maintained by [Varela Insights](https://www.varelainsights.com/) (Monterrey, Mexico).
+The default script installs Google's native Antigravity CLI on Linux/WSL, macOS or Windows. A separate macOS Homebrew script also installs Gemini, Claude Code, Qwen and Codex. One-liner (Linux/WSL): `/bin/bash -c "$(curl -fsSL https://kessel.varelainsights.com/agy)"`. Full docs: https://varelaia.github.io/antigravity-installer/ · MIT license, maintained by [Varela Insights](https://www.varelainsights.com/) (Monterrey, Mexico).
 
 ---
 
@@ -28,7 +28,7 @@ falta para el catálogo *opcional* de skills ([ver por qué](https://varelaia.gi
 
 El desarrollo y despliegue de agentes autónomos en entornos locales presenta tres fricciones críticas que este repositorio resuelve bajo una filosofía de **resiliencia y seguridad**:
 
-1. **Aislamiento sin privilegios de Administrador**: Evitar la corrupción de permisos del sistema. Los instaladores tradicionales obligan al uso de `sudo npm install -g` en macOS/Linux, alterando la propiedad del sistema de archivos. Este instalador aísla todo al directorio `$HOME` utilizando NVM/FNM y un prefijo global local en espacio de usuario.
+1. **Aislamiento sin privilegios de Administrador**: Evitar la corrupción de permisos del sistema. Los instaladores tradicionales obligan al uso de `sudo npm install -g` en macOS/Linux, alterando la propiedad del sistema de archivos. El instalador básico coloca el ejecutable en el directorio del usuario. El catálogo comunitario opcional utiliza Node.
 2. **Seguridad Preventiva de Secretos (Zero-Trust)**: El desarrollo de automatizaciones con IAs requiere API Keys y credenciales de bases de datos. Este repositorio implementa una configuración defensiva y reglas estrictas en `.gitignore` para bloquear de forma preventiva cualquier fuga de llaves hacia repositorios públicos.
 3. **Estandarización de Entornos**: Homologar el comportamiento de ejecución de los agentes locales para que repliquen fielmente el arsenal y variables de la flota de producción, reduciendo el tiempo de onboarding y configuración de días a un solo comando.
 
@@ -87,8 +87,8 @@ Si deseas instalar el entorno sin tener que clonar este repositorio, puedes copi
 ```
 *⚠️ **Importante**: Al finalizar la instalación, debes reiniciar tu terminal o ejecutar en la misma consola:* `source ~/.zshrc`
 
-### 2. Linux / WSL (Completo: NVM + Node LTS + Antigravity)
-*Instala NVM, la versión LTS estable de Node.js y npm, y configura la CLI de Antigravity:*
+### 2. Linux / WSL — opcional, preparar Node para el catálogo comunitario
+*Para instalar la terminal usa la opción 3. Esta opción prepara Node y muestra cómo instalar el catálogo comunitario de skills. Para los skills de Varela consulta [el catálogo público](https://github.com/varelaia/claude-skills-public).*
 ```
 /bin/bash -c "$(curl -fsSL https://kessel.varelainsights.com/agy-skills)"
 ```
@@ -102,7 +102,7 @@ Si deseas instalar el entorno sin tener que clonar este repositorio, puedes copi
 *⚠️ **Importante**: Al finalizar la instalación, debes reiniciar tu terminal o ejecutar en la misma consola:* `source ~/.bashrc`
 
 ### 4. Windows Nativo (PowerShell sin privilegios de Administrador)
-*Descarga e inicializa el instalador de PowerShell que configura FNM, Node.js y Antigravity:*
+*Instala el ejecutable nativo de Antigravity y configura el PATH de usuario:*
 ```
 Set-ExecutionPolicy -ExecutionPolicy Bypass -Scope Process -Force; irm https://kessel.varelainsights.com/agy-ps | iex
 ```
